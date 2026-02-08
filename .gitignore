@@ -1,0 +1,14 @@
+# Ignore Java compiled class files
+*.class
+
+# Ignore Log files
+*.log
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE specific folders (optional)
+.idea/
+.vscode/
+*.swp
